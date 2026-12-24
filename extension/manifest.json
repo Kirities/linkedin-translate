@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "领英直译 · LinkedIn",
+  "version": "1.1.0",
+  "description": "逐段英译中，自动跟进动态内容。使用 Chrome 本地翻译，点击可还原。",
+  "minimum_chrome_version": "138",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.linkedin.com/*"
+      ],
+      "js": [
+        "translate.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "领英直译 · 在职位页显示翻译按钮"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "worker.js"
+  }
+}
