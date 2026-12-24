@@ -2,9 +2,9 @@
 
 # LinkedIn Translate · 领英直译
 
-**[Download ZIP · 下载插件](https://github.com/Kirities/linkedin-translate/archive/refs/heads/main.zip)**　·　[中文指南](#中文指南)　·　[English guide](#english-guide)　·　[Issues](https://github.com/Kirities/linkedin-translate/issues)
+**[Download ZIP · 下载插件](https://github.com/Kirities/linkedin-translate/releases/download/v1.1.0/LinkedInTranslate-v1.1.0.zip)**　·　[中文指南](#中文指南)　·　[English guide](#english-guide)　·　[Issues](https://github.com/Kirities/linkedin-translate/issues)
 
-**Chrome 138+**　 /　 **Manifest V3**　 /　 **EN → 简体中文**　 /　 **v1.1.0**
+**Chrome 138+**　 /　 **Manifest V3**　 /　 **EN → 简体中文**　 /　 **v1.1.0**　 /　 **[MIT License](LICENSE)**
 
 ## 中文指南
 
@@ -14,7 +14,7 @@
 
 1. 下载上方 ZIP，解压到一个方便长期保留的位置。无需编译或配置 API 密钥。
 2. 在桌面版 Chrome 地址栏输入 `chrome://extensions/`，打开右上角的「开发者模式」。
-3. 点击「加载已解压的扩展程序」，选择 **`linkedin-translate-main/extension`**。选中的文件夹里应直接包含 `manifest.json`。
+3. 点击「加载已解压的扩展程序」，选择 **`LinkedInTranslate`**。选中的文件夹里应直接包含 `manifest.json`。
 4. 刷新领英职位页，点击右侧 **译成中文**。首次使用时，Chrome 可能需要联网下载英中语言包。
 
 | 页面按钮 | 使用时机 |
@@ -40,7 +40,7 @@ LinkedIn can show Chinese navigation around an English job description. This ext
 
 1. Download the ZIP above and extract it to a folder you plan to keep. No build step or API key is required.
 2. Open `chrome://extensions/` in desktop Chrome and enable **Developer mode**.
-3. Choose **Load unpacked** and select **`linkedin-translate-main/extension`**, the directory containing `manifest.json`.
+3. Choose **Load unpacked** and select **`LinkedInTranslate`**, the directory containing `manifest.json`.
 4. Refresh your LinkedIn tab and click **译成中文** on the right. Chrome may download an English–Chinese language pack on first use. The device must support the [Translator API](https://developer.chrome.com/docs/ai/translator-api).
 
 Use **重扫** to retry missed sections and **还原英文** to stop and restore the original text. **×** restores the page and hides the controls. Click the toolbar icon to bring them back. After a full page reload, start translation again.
@@ -68,3 +68,9 @@ node test.cjs
 When reporting an issue, include your Chrome version, page type and steps to reproduce. Please redact personal details.
 
 Independent project, unaffiliated with LinkedIn or Google. 本项目由第三方独立开发。
+
+## License · 许可证
+
+Released under the [MIT License](LICENSE). Keep the copyright and license notice with copies or substantial portions of the software.
+
+本项目采用 [MIT 许可证](LICENSE)。分发软件副本或其重要部分时，请保留版权声明和许可声明。
