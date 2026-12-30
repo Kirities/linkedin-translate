@@ -199,12 +199,12 @@
         }
       }
       status.textContent = failures.size
-        ? failures.size + " 段翻译失败，点重扫重试"
+        ? failures.size + " 段没翻译成功，点「重扫」重试"
         : originals.size
           ? ""
-          : "正在监听，暂未找到可翻译的英文";
+          : "还没找到英文段落";
     } catch {
-      if (active) status.textContent = "扫描中断，请点重扫";
+      if (active) status.textContent = "扫描中断，点「重扫」重试";
     } finally {
       running = false;
       if (dirty && active) schedule();
@@ -221,12 +221,12 @@
     }
     if (!globalThis.Translator) {
       status.textContent =
-        "当前环境没有本地翻译接口，请使用新版桌面 Chrome 普通窗口";
+        "本地翻译不可用，请用 Chrome 138 或更高版本的普通窗口打开";
       return;
     }
     const token = ++generation;
     toggle.disabled = true;
-    status.textContent = "准备英中翻译，首次使用需下载语言包…";
+    status.textContent = "正在加载语言包…";
     try {
       engine ||= await Translator.create({
         ...pair,
@@ -242,14 +242,14 @@
       active = true;
       toggle.textContent = "还原英文";
       retry.hidden = false;
-      status.textContent = "正在逐段翻译…";
+      status.textContent = "正在翻译…";
       poll = setInterval(schedule, 4000);
       scan();
     } catch (e) {
       status.textContent =
-        "英中语言包启动失败（" +
+        "语言包加载失败（" +
         e.name +
-        "）。请检查网络、磁盘空间和 Chrome 版本后再点翻译。";
+        "）。请检查网络和可用磁盘空间后重试。";
     } finally {
       toggle.disabled = false;
     }
