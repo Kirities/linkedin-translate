@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "领英直译 · LinkedIn",
-  "version": "1.1.0",
-  "description": "逐段英译中，自动跟进动态内容。使用 Chrome 本地翻译，点击可还原。",
+  "name": "__MSG_name__",
+  "version": "1.1.1",
+  "description": "__MSG_description__",
   "minimum_chrome_version": "138",
   "content_scripts": [
     {
@@ -16,7 +16,13 @@
     }
   ],
   "action": {
-    "default_title": "领英直译 · 在职位页显示翻译按钮"
+    "default_title": "__MSG_hint__",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
   },
   "permissions": [
     "activeTab",
@@ -24,5 +30,12 @@
   ],
   "background": {
     "service_worker": "worker.js"
-  }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "default_locale": "zh_CN"
 }

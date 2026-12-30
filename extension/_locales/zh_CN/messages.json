@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "领英直译 · LinkedIn"
+  },
+  "description": {
+    "message": "在领英上把英文职位描述翻成中文。切换职位时自动补译，也可以随时看回原文。"
+  },
+  "hint": {
+    "message": "显示领英直译面板"
+  }
+}

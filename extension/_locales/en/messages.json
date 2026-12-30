@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "LinkedIn Translate · 领英直译"
+  },
+  "description": {
+    "message": "Read English LinkedIn job descriptions in Simplified Chinese using on-device translation."
+  },
+  "hint": {
+    "message": "Show translation controls on LinkedIn"
+  }
+}
